@@ -1,2 +1,2 @@
-# mcmod
-各种ai mod
+# AE2-FTB任务检测器-gtnh
+gpt制作
